@@ -1,0 +1,6 @@
+{
+  "name": "Student Management Hub",
+  "description": "An interactive desktop simulator, source code laboratory, and AI-powered Viva exam prep companion for Python Tkinter & SQLite college projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
